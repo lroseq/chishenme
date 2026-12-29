@@ -1,7 +1,20 @@
 # 吃什么
 
-离线家常菜谱 Android App（1293 道菜谱）。
+离线家常菜谱 Android App（1356 道菜谱，无广告、无账号、不联网、不收集个人信息）。
 
 ## 下载
 
-[下载最新 APK](https://github.com/lroseq/chishenme/releases/latest)
+[下载最新 APK](https://github.com/lroseq/chishenme/releases/latest) · [查看全部版本](https://github.com/lroseq/chishenme/releases)
+
+## 最新更新 v1.3.9
+
+- 菜谱 1293 → 1356 道：早餐专题、杂粮、酱料发酵与地域深度新增 63 道
+- 早餐专题：新增 16 道，早餐总数 106 道（华夫饼、欧姆蛋、班尼迪克蛋、萝卜糕、流沙包、锅边糊、大碴子粥、山东杂粮煎饼、贵州糯米饭、烧饵块、新疆咸奶茶等）
+- 调味手册：42 种味型、19 条原理、16 类人群需求、12 条缺料替换
+- 步骤计时器：离开页面或息屏后继续计时，到点发通知
+- 补缺：糟溜鱼片、熟醉虾、莜面鱼鱼、青稞饼、中东鹰嘴豆泥、越南法包、泰式青木瓜沙拉等
+
+## 说明
+
+- 安装包在 [Releases](https://github.com/lroseq/chishenme/releases) 下载，历史版本可在页面中查看。
+- 营养与成本为估算，不构成医疗或营养建议。
